@@ -96,8 +96,7 @@ Hermes AI Agent v5.7, yerel yapay zeka modellerini doğrudan kullanıcının ken
 
 * **Opsiyonel Bulut Aktarımı:** Yalnızca kullanıcının açık tercihiyle Google Gemini API motoru seçilip API anahtarı girildiğinde, ilgili sohbet istemleri yanıt üretilmesi amacıyla Google Gemini API sunucularına iletilir.
 
-* **Kullanıcı Kontrolü ve 6698 Sayılı KVKK:** Giriş parolaları tek yönlü kriptografik özet (hash) ile, Gemini API anahtarları Windows DPAPI ile korunur. Kullanıcılar diledikleri zaman geçmiş sohbetlerini uygulama içinden silebilir veya yerel veri dosyalarını kaldırabilir.
-
+* **Kullanıcı Kontrolü ve 6698 Sayılı KVKK:** Giriş parolaları tek yönlü kriptografik özet (hash) ile, Gemini API anahtarları Windows DPAPI ile korunur. Kullanıcılar diledikleri zaman geçmiş sohbetlerini uygulama içinden silebilir veya yerel veri dosyalarını kaldırabilir. Google ve Google Gemini Yapay Zekalarının gizlilik ve veri saklamasından Ghost Research sorumlu değildir.
 
 
 ---
@@ -186,5 +185,5 @@ Hermes AI Agent v5.7 executes local Large Language Models (LLMs) directly on you
 
 * **Optional Cloud Transmission:** Data is transmitted externally only when you explicitly select Google Gemini and provide your own API key.
 
-* **Data Protection:** Login passwords are stored as salted cryptographic hashes, Gemini API keys are encrypted via Windows DPAPI, and users retain full control to delete chats or local data files at any time.
+* **Data Protection:** Login passwords are stored as salted cryptographic hashes, Gemini API keys are encrypted via Windows DPAPI, and users retain full control to delete chats or local data files at any time. Ghost Research is not responsible for the privacy and data storage practices of Google and Google Gemini artificial intelligence systems.
 
