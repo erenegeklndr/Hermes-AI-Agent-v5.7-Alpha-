@@ -1,4 +1,5 @@
-![Hermes AI Agent v5.7 Banner](assets-hermes2.png)
+<img width="1024" height="1024" alt="assets-hermes2" src="https://github.com/user-attachments/assets/9a423fae-36fb-47a2-8b8c-58d551cda207" />
+
 
 
 
