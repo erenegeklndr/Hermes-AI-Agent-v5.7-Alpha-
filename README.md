@@ -1,4 +1,4 @@
-![Hermes AI Agent v5.7 Banner](assets/hermes-banner.png)
+![Hermes AI Agent v5.7 Banner](assets-hermes2.png)
 
 
 
